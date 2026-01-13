@@ -1,0 +1,14 @@
+c:\Users\DELL\Documents\Meus códigos\RDI\bin\Debug\net10.0\RDI.exe
+C:\Users\DELL\Documents\Meus códigos\RDI\bin\Debug\net10.0\RDI.deps.json
+C:\Users\DELL\Documents\Meus códigos\RDI\bin\Debug\net10.0\RDI.runtimeconfig.json
+c:\Users\DELL\Documents\Meus códigos\RDI\bin\Debug\net10.0\RDI.dll
+c:\Users\DELL\Documents\Meus códigos\RDI\bin\Debug\net10.0\RDI.pdb
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.AssemblyInfoInputs.cache
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.AssemblyInfo.cs
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.csproj.CoreCompileInputs.cache
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.dll
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\refint\RDI.dll
+c:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.pdb
+C:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\RDI.genruntimeconfig.cache
+C:\Users\DELL\Documents\Meus códigos\RDI\obj\Debug\net10.0\ref\RDI.dll
